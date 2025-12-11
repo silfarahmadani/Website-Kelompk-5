@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Diagnosa Penyakit Tanaman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="fade-in">
+        <img src="logo.svg" alt="" class="logo">
+        <h1 class="title">Sistem Diagnosa Penyakit Tanaman</h1>
+    </header>
+
+    <section class="card fade-in">
+        <h2>Masukkan Gejala Tanaman</h2>
+        <p class="instruksi"><strong>Daftar gejala yang dikenali sistem:</strong></p>
+        <ul class="instruksi">
+            <li>daun menguning</li>
+            <li>bercak daun</li>
+            <li>daun layu</li>
+            <li>batang membusuk</li>
+            <li>akar membusuk</li>
+            <li>tanaman kerdil</li>
+            <li>buah membusuk</li>
+            <li>serbuk putih</li>
+            <li>serbuk hitam</li>
+            <li>lendir keluar</li>
+            <li>tanaman mati mendadak</li>
+        </ul>
+        <p class="instruksi">Contoh: daun menguning, bercak coklat, layu, akar busuk...</p>
+
+        <textarea id="gejalaInput" placeholder="Masukkan gejala tanaman..."></textarea>
+
+        <div class="btn-group">
+            <button onclick="diagnosa()" class="btn-primary">Diagnosa</button>
+            <button onclick="simpanHasil()" class="btn-secondary">Simpan Hasil</button>
+        </div>
+    </section>
+
+    <section class="card fade-in">
+        <h2>Hasil Diagnosa</h2>
+        <div id="hasilDiagnosa" class="hasil-box">Belum ada diagnosa.</div>
+    </section>
+
+    <section class="card fade-in">
+        <h2>Riwayat Diagnosa</h2>
+        <ul id="riwayatList" class="riwayat-list"></ul>
+    </section>
+
+    <footer>
+        <p>© 2025 Sistem Diagnosa Tanaman — Kelompok 5</p>
+    </footer>
+
+    </script>
+    <script src="script.js"></script>
+
+    <!-- Data dan logic diagnosa terperinci (ditambahkan) -->
+    <script src="diagnosa-data.js"></script>
+    <script src="diagnosa-enhanced.js"></script>
+
+    <!-- Modal konfirmasi hapus riwayat (ditambahkan) -->
+    <div id="confirmModal" class="confirm-modal" style="display:none">
+        <div class="confirm-card">
+            <h3>Konfirmasi Hapus</h3>
+            <p class="confirm-message">Hapus riwayat diagnosa ini?</p>
+            <div class="confirm-actions">
+                <button id="confirmCancel" class="btn-secondary">Batal</button>
+                <button id="confirmYes" class="btn-delete confirm-yes">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="riwayat-delete.js"></script>
+</body>
+
+</html>
